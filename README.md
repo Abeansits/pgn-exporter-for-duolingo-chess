@@ -1,3 +1,16 @@
+```
+                   _+_
+     \^^^/        (   )        ,^.        [`'`']        .          _
+     (   )         ) (        (  '\        |  |        ( )        ( )
+      ) (         /   \        |  \        |  |        / \        / \
+     /___\       /_____\      /____\      [____]      /___\      (___)
+
+  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##
+    ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##
+
+          1. e4 e5  2. Nf3 Nc6  ...  every game, one .pgn file
+```
+
 # PGN exporter for Duolingo Chess
 
 Download every chess game you've played in Duolingo's chess course as one standard PGN file, ready to import into Lichess, chess.com or any chess app for analysis.
