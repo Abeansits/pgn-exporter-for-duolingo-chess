@@ -31,3 +31,7 @@ The script reads your Duolingo session from the page you're already signed in to
 ## Disclaimer
 
 Not affiliated with, endorsed by, or sponsored by Duolingo. Duolingo is a trademark of Duolingo, Inc.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
